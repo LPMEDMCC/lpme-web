@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPME: Mena's #1 Music Studio in Dubai</title>
+<meta name="description" content="LPME is Dubai's premier creative production hub, offering world-class recording studios, Dolby Atmos mixing, music production, video production, events, publishing, and artist development in one integrated facility.">
+<link rel="icon" href="/images/favicon.ico">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=Vollkorn:wght@400;600&family=Arimo:wght@400;600;700&family=Carattere&family=Great+Vibes&display=swap" rel="stylesheet">
+<!-- Styles -->
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/burger.css">
+<link rel="stylesheet" href="/assets/css/custom.css">
+</head>
+<body class="home itemid-101">
+
+<div id="lp-loader"><img src="/images/logo/LPME-LOGO.png" alt="LPME"></div>
+
+<div id="lp-backdrop"></div>
+
+<!-- ===== Header: burger + menu ===== -->
+<div class="sm-btn-110" id="lpBurgerBtn" aria-label="Menu" role="button" tabindex="0">
+  <div class="menu-icon-cont"><div class="menu-icon3"><span></span></div></div>
+</div>
+
+<nav class="off-menu_110 sm-menu" id="off-menu_110" aria-label="Main menu">
+  <div class="sm-logo"><img alt="LPME" src="/images/menu-logo.png"></div>
+  <div class="sm-levels">
+    <div class="sm-level level1"><dl class="level1">
+      <dt class="level1 off-nav-101"><div class="inner"><div class="link"><a href="/">Home</a></div></div></dt>
+      <dt class="level1 off-nav-118"><div class="inner"><div class="link"><a href="/about.html">About</a></div></div></dt>
+      <dt class="level1 off-nav-119"><div class="inner"><div class="link"><a href="/news.html">News</a></div></div></dt>
+      <dt class="level1 off-nav-120"><div class="inner"><div class="link"><a href="/contact.html">Contact</a></div></div></dt>
+      <dt class="level1 off-nav-121"><div class="inner"><div class="link"><a href="/studios.html">Studios</a></div></div></dt>
+      <dt class="level1 off-nav-122"><div class="inner"><div class="link"><a href="/videos.html">Videos</a></div></div></dt>
+      <dt class="level1 off-nav-123"><div class="inner"><div class="link"><a href="https://www.instagram.com/lpme.studios" target="_blank" rel="noopener">Instagram</a></div></div></dt>
+      <dt class="level1 off-nav-124"><div class="inner"><div class="link"><a href="https://www.facebook.com/LPME.Studio" target="_blank" rel="noopener">Facebook</a></div></div></dt>
+      <dt class="level1 off-nav-125"><div class="inner"><div class="link"><a href="https://www.youtube.com/@LPME.Studios" target="_blank" rel="noopener">YouTube</a></div></div></dt>
+    </dl></div>
+  </div>
+</nav>
+
+<!-- Top-center logo (hidden on home via custom.css) -->
+<div id="lpmeTopLogo" aria-label="LPME Logo"><img src="/images/logo/LPME-LOGO.png" alt="LPME" width="120"></div>
+
+<main>
+
+  <!-- 1 — HERO VIDEO -->
+  <section class="lp-section home-hero burger-dark" id="home-hero">
+    <video autoplay muted loop playsinline preload="auto">
+      <source src="/images/slider15/homepage-hero.mp4" type="video/mp4">
+    </video>
+    <div class="lpme-scroll-wrap"><div class="lpme-scroll-line"></div><div class="lpme-scroll-text">SCROLL</div></div>
+  </section>
+
+  <!-- 2 — TAGLINE -->
+  <section class="lp-section home-tagline burger-dark" id="home-tagline">
+    <canvas class="tag-fx" id="tagFx" aria-hidden="true"></canvas>
+    <p class="tag">WHERE THE <span class="accent big">senses</span> SURPASS THE ORDINARY!<br>
+      A PREMIUM HUB OF CREATIVITY,<br>
+      EXPERTISE <span class="accent">&amp;</span> STATE-OF-THE-ART<br>
+      AUDIO <span class="accent">&amp;</span> VIDEO EQUIPMENT.</p>
+  </section>
+
+  <!-- 3 — TAB HERO (STUDIOS / DOLBY ATMOS / GEAR) -->
+  <section class="lp-section home-tabs burger-dark" id="home-tabs">
+    <div class="lpme-tabs-wrap" id="lpmeTabs" data-load-duration="9500" data-slide-move-ms="450">
+      <div class="lpme-bg">
+        <video class="lpme-bg-video is-active" loop muted playsinline preload="metadata"><source src="/video/MAINSTUDIO.mp4" type="video/mp4"></video>
+        <video class="lpme-bg-video" loop muted playsinline preload="metadata"><source src="/video/DOLBY.mp4" type="video/mp4"></video>
+        <video class="lpme-bg-video" loop muted playsinline preload="metadata"><source src="/video/GEAR.mp4" type="video/mp4"></video>
+      </div>
+      <div class="lpme-center">
+        <nav class="lpme-tabs" role="tablist" aria-label="Studios tabs">
+          <button class="lpme-tab is-active" role="tab" data-tab="0" id="tab-studios" aria-controls="panel-studios" aria-selected="true">STUDIOS</button>
+          <button class="lpme-tab" role="tab" data-tab="1" id="tab-atmos" aria-controls="panel-atmos" aria-selected="false">DOLBY ATMOS</button>
+          <button class="lpme-tab" role="tab" data-tab="2" id="tab-gear" aria-controls="panel-gear" aria-selected="false">GEAR</button>
+          <span class="lpme-underline" aria-hidden="true"></span>
+          <span class="lpme-glowline" aria-hidden="true"></span>
+        </nav>
+        <section class="lpme-panels">
+          <div class="lpme-panel is-active" id="panel-studios" role="tabpanel" aria-labelledby="tab-studios">
+            <p style="text-transform:uppercase;padding-top:30px;font-family:Cambria,'Hoefler Text','Liberation Serif',Times,'Times New Roman',serif">The State-of-the-art Main Studio<br>featuring SSL Duality Fuse Console and<br>Six exceptional fully-equipped Production Rooms.</p>
+            <div class="lpme-cta" style="padding-top:50px;"><a href="/studios.html">DISCOVER MORE</a><span class="lpme-cta-line" aria-hidden="true"></span></div>
+          </div>
+          <div class="lpme-panel" id="panel-atmos" role="tabpanel" aria-labelledby="tab-atmos">
+            <p style="text-transform:uppercase;padding-top:30px;padding-bottom:30px;font-family:Cambria,'Hoefler Text','Liberation Serif',Times,'Times New Roman',serif">Recognized as one of the best Dolby Studios in the world,<br>our two dolby-equipped spaces (9.1.4 &amp; 11.1.6 configuration)<br>feature technology such as the Avid S6 console and PMC speakers.</p>
+            <div class="lpme-logos"><img alt="Dolby Atmos" src="/images/home/dolby-atmos.svg" style="width:300px;height:87px;"><img alt="PMC" src="/images/home/pmc.svg" style="width:300px;height:87px;"></div>
+            <div class="lpme-cta" style="padding-top:50px;"><a href="/studios.html">DISCOVER MORE</a><span class="lpme-cta-line" aria-hidden="true"></span></div>
+          </div>
+          <div class="lpme-panel" id="panel-gear" role="tabpanel" aria-labelledby="tab-gear">
+            <p style="text-transform:uppercase;padding-top:30px;font-family:Cambria,'Hoefler Text','Liberation Serif',Times,'Times New Roman',serif">The renowned Fairchild 670 Outboard,<br>the legendary Studer A827 Recorder,<br>in addition to legendary Microphone Collections.</p>
+            <div class="lpme-cta" style="padding-top:50px;"><a href="/studios.html">DISCOVER MORE</a><span class="lpme-cta-line" aria-hidden="true"></span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 — WHAT WE DO -->
+  <section class="lp-section home-what burger-dark" id="home-what">
+    <p class="eyebrow">WHAT WE DO</p>
+    <h2 class="title">LPME Services</h2>
+  </section>
+
+  <!-- 5 — SERVICES GRID -->
+  <section class="lp-section home-services burger-dark" id="home-services">
+    <div class="svc-grid">
+      <div class="svc-card"><img class="svc-bg" src="/images/home/Audio.jpg" alt="Audio service"><div class="svc-content"><h3>AUDIO</h3><ul><li>Sonic Branding</li><li>Mix and Mastering</li><li>Dolby Atmos Mixing</li></ul></div></div>
+      <div class="svc-card"><img class="svc-bg" src="/images/home/Video.jpg" alt="Video service"><div class="svc-content"><h3>VIDEO</h3><ul><li>Video Production</li><li>VFX and CGI</li><li>Animation</li></ul></div></div>
+      <div class="svc-card"><img class="svc-bg" src="/images/home/Records.jpg" alt="Records service"><div class="svc-content"><h3>RECORDS</h3><ul><li>Music Production</li><li>Music Distribution</li><li>Artist &amp; Repertoire</li></ul></div></div>
+      <div class="svc-card"><img class="svc-bg" src="/images/home/Publishing.jpg" alt="Publishing service"><div class="svc-content"><h3>PUBLISHING</h3><ul><li>Music Rights Administration</li><li>Sync Licensing</li><li>Royalty Management</li></ul></div></div>
+      <div class="svc-card"><img class="svc-bg" src="/images/home/Events.jpg" alt="Events service"><div class="svc-content"><h3>EVENTS</h3><ul><li>Event Management</li><li>Live Entertainment</li><li>Event Consultancy</li></ul></div></div>
+      <div class="svc-card"><img class="svc-bg" src="/images/home/Foundation.jpg" alt="Foundation"><div class="svc-content"><h3>FOUNDATION</h3><ul><li>Education and Mentorship</li><li>Cultural Philanthropy</li><li>Research and Advocacy</li></ul></div></div>
+    </div>
+  </section>
+
+  <!-- 6 — ABOUT TEASER -->
+  <section class="lp-section home-about burger-dark" id="home-about">
+    <div class="lpme-scroll-wrap"><div class="lpme-scroll-line"></div></div>
+    <p class="eyebrow">About LPME Studios</p>
+    <h2 class="headline">A Discovery of our<br>Pioneering Vision,<br>Expertise <span class="amp">&amp;</span> Gear</h2>
+    <div class="lp-cta"><a href="/about.html">LEARN MORE</a><span class="lp-cta-line" aria-hidden="true"></span></div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="lp-footer">
+  <div class="foot-grid">
+    <div class="foot-col">
+      <h4>Menu</h4>
+      <a href="/about.html">ABOUT</a><br><a href="/studios.html">STUDIOS</a><br>
+      <a href="/videos.html">VIDEOS</a><br><a href="/contact.html">CONTACT</a>
+    </div>
+    <div class="foot-col">
+      <h4>Links</h4>
+      <a href="/privacy-policy.html">Privacy Policy</a><br><a href="/terms-conditions.html">Terms &amp; Conditions</a>
+      <p class="foot-social" style="margin-top:14px;">
+        <a href="https://www.instagram.com/lpme.studios" target="_blank" rel="noopener">IG</a> |
+        <a href="https://www.youtube.com/@LPME.Studios" target="_blank" rel="noopener">YT</a> |
+        <a href="https://www.facebook.com/LPME.Studio" target="_blank" rel="noopener">FB</a>
+      </p>
+    </div>
+    <div class="foot-col">
+      <h4>Contact</h4>
+      <p><strong style="color:#fff;">LP.ME</strong><br>Dubai, UAE<br><a href="mailto:info@lp.me">info@lp.me</a></p>
+    </div>
+  </div>
+  <img class="foot-logo" src="/images/logo/LPME-LOGO.png" alt="LPME">
+  <div class="foot-bottom">© LPME DMCC — All rights reserved.</div>
+</footer>
+
+<!-- Scripts -->
+<script src="/assets/js/vendor/tone.min.js"></script>
+<script src="/assets/js/site.js"></script>
+<script src="/assets/js/tabs.js"></script>
+<script src="/assets/js/tagline-fx.js"></script>
+</body>
+</html>

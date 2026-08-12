@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPME: Mena's #1 Music Studio in Dubai</title>
+<meta name="description" content="LPME is Dubai's premier creative production hub, offering world-class recording studios, Dolby Atmos mixing, music production, video production, events, publishing, and artist development in one integrated facility.">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=Vollkorn:wght@400;600&family=Arimo:wght@400;600;700&family=Carattere&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/burger.css">
+<link rel="stylesheet" href="/assets/css/pages.css">
+<link rel="stylesheet" href="/assets/css/custom.css">
+<link rel="stylesheet" href="/assets/pianokb/kb.css">
+</head>
+<body class="contact-page com-content view-article itemid-120">
+
+<div id="lp-loader"><img src="/images/logo/LPME-LOGO.png" alt="LPME"></div>
+
+<div id="lp-backdrop"></div>
+
+<div class="sm-btn-110" id="lpBurgerBtn" aria-label="Menu" role="button" tabindex="0">
+  <div class="menu-icon-cont"><div class="menu-icon3"><span></span></div></div>
+</div>
+
+<nav class="off-menu_110 sm-menu" id="off-menu_110" aria-label="Main menu">
+  <div class="sm-levels">
+    <div class="sm-level level1"><dl class="level1">
+      <dt class="level1 off-nav-101"><div class="inner"><div class="link"><a href="/">Home</a></div></div></dt>
+      <dt class="level1 off-nav-118"><div class="inner"><div class="link"><a href="/about.html">About</a></div></div></dt>
+      <dt class="level1 off-nav-119"><div class="inner"><div class="link"><a href="/news.html">News</a></div></div></dt>
+      <dt class="level1 off-nav-120"><div class="inner"><div class="link"><a href="/contact.html">Contact</a></div></div></dt>
+      <dt class="level1 off-nav-121"><div class="inner"><div class="link"><a href="/studios.html">Studios</a></div></div></dt>
+      <dt class="level1 off-nav-122"><div class="inner"><div class="link"><a href="/videos.html">Videos</a></div></div></dt>
+      <dt class="level1 off-nav-123"><div class="inner"><div class="link"><a href="https://www.instagram.com/lpme.studios" target="_blank" rel="noopener">Instagram</a></div></div></dt>
+      <dt class="level1 off-nav-124"><div class="inner"><div class="link"><a href="https://www.facebook.com/LPME.Studio" target="_blank" rel="noopener">Facebook</a></div></div></dt>
+      <dt class="level1 off-nav-125"><div class="inner"><div class="link"><a href="https://www.youtube.com/@LPME.Studios" target="_blank" rel="noopener">YouTube</a></div></div></dt>
+    </dl></div>
+  </div>
+</nav>
+
+<div id="lpmeTopLogo" aria-label="LPME Logo"><img src="/images/logo/LPME-LOGO.png" alt="LPME" width="120"></div>
+
+<main>
+
+  <!-- Keyboard hero -->
+  <div id="jpianoKB" class="kb-hero">
+    <div class="kb-keys"></div>
+    <div class="kb-hero-text">
+      <h5 class="kb-eyebrow">GOT AN INQUIRY</h5>
+      <h1 class="kb-title">WANT TO MAKE A BOOKING,<br>HAVE QUESTIONS ABOUT OUR STUDIOS <span class="amp">&amp;</span> GEAR?<br>CONTACT US!</h1>
+    </div>
+    <div class="kb-scroll-line"></div>
+    <div class="kb-scroll-indicator">SCROLL</div>
+  </div>
+
+  <!-- Inquiry (dark, EQ motif) -->
+  <section class="contact-inquiry burger-dark">
+    <div class="ci-grid">
+      <div>
+        <p class="eyebrow-red">inquiry</p>
+        <h2>Eager to answer all your needs in the quickest time possible.</h2>
+        <p>Please note that we don't rent our studio spaces. As the premium studio facility of the MENA region we work closely with curated creatives by our own A&amp;R team and provide them with our services in a partnership structure.</p>
+      </div>
+      <div class="ci-eq">
+        <div class="circle" aria-hidden="true"></div>
+        <div class="eqbars">
+          <div class="eqcol"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="eqcol"><span></span><span></span><span></span><span></span></div>
+          <div class="eqcol"><span></span><span></span><span></span></div>
+          <div class="eqcol"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <form class="lpme-rsform" id="lpmeContactForm">
+      <input type="hidden" name="access_key" value="7af7a05c-37a9-45cd-aff8-dac5aaaede7d">
+      <input type="hidden" name="subject" value="New LPME website inquiry">
+      <input type="hidden" name="from_name" value="LPME Website">
+      <input type="hidden" name="ccemail" value="ali@lp.me">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="field"><input id="c-name" type="text" name="name" placeholder="Name" required></div>
+      <div class="field"><input id="c-email" type="email" name="email" placeholder="Email" required></div>
+      <div class="field"><textarea id="c-msg" name="message" placeholder="Message" required></textarea></div>
+      <div class="form-footer"><button type="submit">Submit</button><div class="btn-underline"></div></div>
+    </form>
+    <div class="lpme-thankyou" id="lpmeThankyou"><h3>Thank you!</h3><p>Your message has been sent. We'll get back to you shortly.</p></div>
+  </section>
+
+  <script>
+  (function(){
+    const form=document.getElementById('lpmeContactForm');
+    const ty=document.getElementById('lpmeThankyou');
+    if(!form) return;
+    form.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const data=new FormData(form);
+      try{
+        const res=await fetch('https://api.web3forms.com/submit',{method:'POST',body:data,headers:{'Accept':'application/json'}});
+        const j=await res.json();
+        if(j.success){ form.style.display='none'; ty.classList.add('show'); }
+        else { alert('Sorry, something went wrong. Please email info@lp.me'); }
+      }catch(err){ alert('Sorry, something went wrong. Please email info@lp.me'); }
+    });
+  })();
+  </script>
+</main>
+
+<footer class="lp-footer">
+  <div class="foot-grid">
+    <div class="foot-col">
+      <h4>Menu</h4>
+      <a href="/about.html">ABOUT</a><br><a href="/studios.html">STUDIOS</a><br>
+      <a href="/videos.html">VIDEOS</a><br><a href="/contact.html">CONTACT</a>
+    </div>
+    <div class="foot-col">
+      <h4>Links</h4>
+      <a href="/privacy-policy.html">Privacy Policy</a><br><a href="/terms-conditions.html">Terms &amp; Conditions</a>
+      <p class="foot-social" style="margin-top:14px;">
+        <a href="https://www.instagram.com/lpme.studios" target="_blank" rel="noopener">IG</a> |
+        <a href="https://www.youtube.com/@LPME.Studios" target="_blank" rel="noopener">YT</a> |
+        <a href="https://www.facebook.com/LPME.Studio" target="_blank" rel="noopener">FB</a>
+      </p>
+    </div>
+    <div class="foot-col">
+      <h4>Contact</h4>
+      <p><strong style="color:#fff;">LP.ME</strong><br>Dubai, UAE<br><a href="mailto:info@lp.me">info@lp.me</a></p>
+    </div>
+  </div>
+  <img class="foot-logo" src="/images/logo/LPME-LOGO.png" alt="LPME">
+  <div class="foot-bottom">© LPME DMCC — All rights reserved.</div>
+</footer>
+
+<script src="/assets/js/vendor/tone.min.js"></script>
+<script src="/assets/js/site.js"></script>
+<script src="/assets/pianokb/kb.js"></script>
+</body>
+</html>
