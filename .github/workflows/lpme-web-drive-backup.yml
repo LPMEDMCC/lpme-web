@@ -1,0 +1,81 @@
+name: LPME Web - Google Drive Backup
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lpme-web-google-drive-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DRIVE_FOLDER_ID: 1zhknJIpfu8W2F_qNUmeNFdcfzBRZ4Fck
+    steps:
+      - name: Check out repository and full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Prepare current files, Git history and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/current"
+          rsync -a --exclude='.git/' "$GITHUB_WORKSPACE/" "$RUNNER_TEMP/current/"
+          test "$(find "$RUNNER_TEMP/current" -type f | wc -l)" -gt 0
+          git bundle create "$RUNNER_TEMP/git-history.bundle" --all
+          printf '%s\n' "$GITHUB_SHA" > "$RUNNER_TEMP/commit.txt"
+
+      - name: Install rclone and restore private Drive connection
+        shell: bash
+        env:
+          RCLONE_CONFIG_B64: ${{ secrets.RCLONE_CONFIG_B64 }}
+        run: |
+          set -euo pipefail
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          mkdir -p "$HOME/.config/rclone"
+          printf '%s' "$RCLONE_CONFIG_B64" | base64 --decode > "$HOME/.config/rclone/rclone.conf"
+          chmod 600 "$HOME/.config/rclone/rclone.conf"
+          rclone listremotes | grep -qx 'lpme-gdrive:'
+
+      - name: Safety check against accidental mass deletion
+        shell: bash
+        run: |
+          set -euo pipefail
+          rclone mkdir 'lpme-gdrive:current' --drive-root-folder-id "$DRIVE_FOLDER_ID"
+          rclone lsf 'lpme-gdrive:current' --recursive --files-only \
+            --drive-root-folder-id "$DRIVE_FOLDER_ID" > "$RUNNER_TEMP/previous-files.txt"
+          previous=$(wc -l < "$RUNNER_TEMP/previous-files.txt")
+          current=$(find "$RUNNER_TEMP/current" -type f | wc -l)
+          if (( previous > 0 && current * 4 < previous * 3 )); then
+            echo "Safety stop: current file count ($current) is below 75% of previous ($previous)."
+            exit 1
+          fi
+
+      - name: Incrementally synchronize current website files
+        shell: bash
+        run: |
+          set -euo pipefail
+          rclone sync "$RUNNER_TEMP/current/" 'lpme-gdrive:current' \
+            --drive-root-folder-id "$DRIVE_FOLDER_ID" \
+            --max-delete 50 --transfers 4 --checkers 8 --stats 30s
+          rclone check "$RUNNER_TEMP/current/" 'lpme-gdrive:current' \
+            --drive-root-folder-id "$DRIVE_FOLDER_ID" --one-way
+
+      - name: Update Git history and recorded commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          rclone copyto "$RUNNER_TEMP/git-history.bundle" 'lpme-gdrive:git-history.bundle' \
+            --drive-root-folder-id "$DRIVE_FOLDER_ID"
+          rclone copyto "$RUNNER_TEMP/commit.txt" 'lpme-gdrive:commit.txt' \
+            --drive-root-folder-id "$DRIVE_FOLDER_ID"
